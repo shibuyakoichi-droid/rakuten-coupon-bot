@@ -1,8 +1,8 @@
 {
-  "generation": 1,
-  "current_coupon_code": "6AAX-YDEV-DTO6-EXS7",
-  "issued_at": "2026-11-26T17:43:20.701130+09:00",
-  "reissue_date": "2026-11-26",
+  "generation": 2,
+  "current_coupon_code": "KORG-5TQF-F52T-O3FV",
+  "issued_at": "2026-12-02T14:00:51.371486+09:00",
+  "reissue_date": "2026-12-02",
   "reissue_count_today": 1,
   "history": [
     {
@@ -11,7 +11,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=WURFVi02QUFYLURUTzYtRVhTNw--&rt=",
       "issued_at": "2026-11-26T17:43:20.701130+09:00",
       "reason": "手動強制発行(--force-issue)"
+    },
+    {
+      "generation": 2,
+      "coupon_code": "KORG-5TQF-F52T-O3FV",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=NVRRRi1LT1JHLUY1MlQtTzNGVg--&rt=",
+      "issued_at": "2026-12-02T14:00:51.371486+09:00",
+      "reason": "残2枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=WURFVi02QUFYLURUTzYtRVhTNw--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=NVRRRi1LT1JHLUY1MlQtTzNGVg--&rt="
 }
