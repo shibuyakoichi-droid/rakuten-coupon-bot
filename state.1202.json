@@ -1,9 +1,9 @@
 {
-  "generation": 3,
-  "current_coupon_code": "WS4Z-NDLS-9QH4-DZA8",
-  "issued_at": "2026-12-02T22:15:37.378838+09:00",
-  "reissue_date": "2026-12-02",
-  "reissue_count_today": 2,
+  "generation": 4,
+  "current_coupon_code": "TMCM-7DKS-DNX9-J0KZ",
+  "issued_at": "2026-12-03T16:15:39.652968+09:00",
+  "reissue_date": "2026-12-03",
+  "reissue_count_today": 1,
   "history": [
     {
       "generation": 1,
@@ -25,7 +25,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=TkRMUy1XUzRaLTlRSDQtRFpBOA--&rt=",
       "issued_at": "2026-12-02T22:15:37.378838+09:00",
       "reason": "残7枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 4,
+      "coupon_code": "TMCM-7DKS-DNX9-J0KZ",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=N0RLUy1UTUNNLUROWDktSjBLWg--&rt=",
+      "issued_at": "2026-12-03T16:15:39.652968+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=TkRMUy1XUzRaLTlRSDQtRFpBOA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=N0RLUy1UTUNNLUROWDktSjBLWg--&rt="
 }
