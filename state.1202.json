@@ -1,9 +1,9 @@
 {
-  "generation": 8,
-  "current_coupon_code": "D2Y7-HPAW-POYF-Y8VD",
-  "issued_at": "2026-12-05T00:00:54.534950+09:00",
+  "generation": 9,
+  "current_coupon_code": "TFCR-CSSP-TD3H-RARE",
+  "issued_at": "2026-12-05T07:15:33.304639+09:00",
   "reissue_date": "2026-12-05",
-  "reissue_count_today": 1,
+  "reissue_count_today": 2,
   "history": [
     {
       "generation": 1,
@@ -60,7 +60,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SFBBVy1EMlk3LVBPWUYtWThWRA--&rt=",
       "issued_at": "2026-12-05T00:00:54.534950+09:00",
       "reason": "残7枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 9,
+      "coupon_code": "TFCR-CSSP-TD3H-RARE",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=Q1NTUC1URkNSLVREM0gtUkFSRQ--&rt=",
+      "issued_at": "2026-12-05T07:15:33.304639+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SFBBVy1EMlk3LVBPWUYtWThWRA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=Q1NTUC1URkNSLVREM0gtUkFSRQ--&rt="
 }
