@@ -1,9 +1,9 @@
 {
-  "generation": 6,
-  "current_coupon_code": "HE4W-VSE1-EF0R-LGEC",
-  "issued_at": "2026-12-04T17:45:43.258207+09:00",
+  "generation": 7,
+  "current_coupon_code": "6TZ6-46RF-SLQ7-Z4KI",
+  "issued_at": "2026-12-04T20:15:33.598740+09:00",
   "reissue_date": "2026-12-04",
-  "reissue_count_today": 1,
+  "reissue_count_today": 2,
   "history": [
     {
       "generation": 1,
@@ -46,7 +46,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VlNFMS1IRTRXLUVGMFItTEdFQw--&rt=",
       "issued_at": "2026-12-04T17:45:43.258207+09:00",
       "reason": "残9枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 7,
+      "coupon_code": "6TZ6-46RF-SLQ7-Z4KI",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=NDZSRi02VFo2LVNMUTctWjRLSQ--&rt=",
+      "issued_at": "2026-12-04T20:15:33.598740+09:00",
+      "reason": "残8枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VlNFMS1IRTRXLUVGMFItTEdFQw--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=NDZSRi02VFo2LVNMUTctWjRLSQ--&rt="
 }
