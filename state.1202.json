@@ -1,9 +1,9 @@
 {
-  "generation": 5,
-  "current_coupon_code": "UDCO-OKCT-EO2M-SEHM",
-  "issued_at": "2026-12-03T23:15:35.242439+09:00",
-  "reissue_date": "2026-12-03",
-  "reissue_count_today": 2,
+  "generation": 6,
+  "current_coupon_code": "HE4W-VSE1-EF0R-LGEC",
+  "issued_at": "2026-12-04T17:45:43.258207+09:00",
+  "reissue_date": "2026-12-04",
+  "reissue_count_today": 1,
   "history": [
     {
       "generation": 1,
@@ -39,7 +39,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=T0tDVC1VRENPLUVPMk0tU0VITQ--&rt=",
       "issued_at": "2026-12-03T23:15:35.242439+09:00",
       "reason": "残10枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 6,
+      "coupon_code": "HE4W-VSE1-EF0R-LGEC",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VlNFMS1IRTRXLUVGMFItTEdFQw--&rt=",
+      "issued_at": "2026-12-04T17:45:43.258207+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=T0tDVC1VRENPLUVPMk0tU0VITQ--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VlNFMS1IRTRXLUVGMFItTEdFQw--&rt="
 }
