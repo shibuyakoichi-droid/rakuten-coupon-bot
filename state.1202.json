@@ -1,9 +1,9 @@
 {
-  "generation": 13,
-  "current_coupon_code": "HIAF-JOHA-LYMV-GES4",
-  "issued_at": "2026-12-05T21:15:32.160299+09:00",
+  "generation": 14,
+  "current_coupon_code": "GCH6-AVOL-K3NT-LPVI",
+  "issued_at": "2026-12-05T23:45:30.872259+09:00",
   "reissue_date": "2026-12-05",
-  "reissue_count_today": 6,
+  "reissue_count_today": 7,
   "history": [
     {
       "generation": 1,
@@ -95,7 +95,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=Sk9IQS1ISUFGLUxZTVYtR0VTNA--&rt=",
       "issued_at": "2026-12-05T21:15:32.160299+09:00",
       "reason": "残0枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 14,
+      "coupon_code": "GCH6-AVOL-K3NT-LPVI",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=QVZPTC1HQ0g2LUszTlQtTFBWSQ--&rt=",
+      "issued_at": "2026-12-05T23:45:30.872259+09:00",
+      "reason": "残8枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=Sk9IQS1ISUFGLUxZTVYtR0VTNA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=QVZPTC1HQ0g2LUszTlQtTFBWSQ--&rt="
 }
