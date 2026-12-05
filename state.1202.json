@@ -1,9 +1,9 @@
 {
-  "generation": 10,
-  "current_coupon_code": "DT9X-IZLO-DBK7-JUKE",
-  "issued_at": "2026-12-05T11:00:57.214863+09:00",
+  "generation": 11,
+  "current_coupon_code": "G3FN-DVVI-6GQ2-OFNB",
+  "issued_at": "2026-12-05T14:30:40.995116+09:00",
   "reissue_date": "2026-12-05",
-  "reissue_count_today": 3,
+  "reissue_count_today": 4,
   "history": [
     {
       "generation": 1,
@@ -74,7 +74,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SVpMTy1EVDlYLURCSzctSlVLRQ--&rt=",
       "issued_at": "2026-12-05T11:00:57.214863+09:00",
       "reason": "残9枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 11,
+      "coupon_code": "G3FN-DVVI-6GQ2-OFNB",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=RFZWSS1HM0ZOLTZHUTItT0ZOQg--&rt=",
+      "issued_at": "2026-12-05T14:30:40.995116+09:00",
+      "reason": "残7枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SVpMTy1EVDlYLURCSzctSlVLRQ--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=RFZWSS1HM0ZOLTZHUTItT0ZOQg--&rt="
 }
