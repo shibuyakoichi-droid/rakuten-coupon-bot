@@ -1,9 +1,9 @@
 {
-  "generation": 14,
-  "current_coupon_code": "GCH6-AVOL-K3NT-LPVI",
-  "issued_at": "2026-12-05T23:45:30.872259+09:00",
-  "reissue_date": "2026-12-05",
-  "reissue_count_today": 7,
+  "generation": 15,
+  "current_coupon_code": "GJUO-QFQP-GMAZ-KIOX",
+  "issued_at": "2026-12-06T12:00:49.978851+09:00",
+  "reissue_date": "2026-12-06",
+  "reissue_count_today": 1,
   "history": [
     {
       "generation": 1,
@@ -102,7 +102,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=QVZPTC1HQ0g2LUszTlQtTFBWSQ--&rt=",
       "issued_at": "2026-12-05T23:45:30.872259+09:00",
       "reason": "残8枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 15,
+      "coupon_code": "GJUO-QFQP-GMAZ-KIOX",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=UUZRUC1HSlVPLUdNQVotS0lPWA--&rt=",
+      "issued_at": "2026-12-06T12:00:49.978851+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=QVZPTC1HQ0g2LUszTlQtTFBWSQ--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=UUZRUC1HSlVPLUdNQVotS0lPWA--&rt="
 }
