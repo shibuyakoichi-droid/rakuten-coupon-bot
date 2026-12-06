@@ -1,9 +1,9 @@
 {
-  "generation": 15,
-  "current_coupon_code": "GJUO-QFQP-GMAZ-KIOX",
-  "issued_at": "2026-12-06T12:00:49.978851+09:00",
+  "generation": 16,
+  "current_coupon_code": "HZFL-1PZL-BXL2-OZAL",
+  "issued_at": "2026-12-06T20:30:46.568413+09:00",
   "reissue_date": "2026-12-06",
-  "reissue_count_today": 1,
+  "reissue_count_today": 2,
   "history": [
     {
       "generation": 1,
@@ -109,7 +109,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=UUZRUC1HSlVPLUdNQVotS0lPWA--&rt=",
       "issued_at": "2026-12-06T12:00:49.978851+09:00",
       "reason": "残9枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 16,
+      "coupon_code": "HZFL-1PZL-BXL2-OZAL",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=MVBaTC1IWkZMLUJYTDItT1pBTA--&rt=",
+      "issued_at": "2026-12-06T20:30:46.568413+09:00",
+      "reason": "残8枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=UUZRUC1HSlVPLUdNQVotS0lPWA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=MVBaTC1IWkZMLUJYTDItT1pBTA--&rt="
 }
