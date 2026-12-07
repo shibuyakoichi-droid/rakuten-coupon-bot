@@ -1,9 +1,9 @@
 {
-  "generation": 17,
-  "current_coupon_code": "LWD2-BAEO-2C89-KFVY",
-  "issued_at": "2026-12-07T08:15:34.158653+09:00",
+  "generation": 18,
+  "current_coupon_code": "642Y-MWWC-STAK-HDHK",
+  "issued_at": "2026-12-07T17:30:46.083443+09:00",
   "reissue_date": "2026-12-07",
-  "reissue_count_today": 1,
+  "reissue_count_today": 2,
   "history": [
     {
       "generation": 1,
@@ -123,7 +123,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=QkFFTy1MV0QyLTJDODktS0ZWWQ--&rt=",
       "issued_at": "2026-12-07T08:15:34.158653+09:00",
       "reason": "残10枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 18,
+      "coupon_code": "642Y-MWWC-STAK-HDHK",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=TVdXQy02NDJZLVNUQUstSERISw--&rt=",
+      "issued_at": "2026-12-07T17:30:46.083443+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=QkFFTy1MV0QyLTJDODktS0ZWWQ--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=TVdXQy02NDJZLVNUQUstSERISw--&rt="
 }
