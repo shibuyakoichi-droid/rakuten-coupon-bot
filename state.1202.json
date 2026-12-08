@@ -1,9 +1,9 @@
 {
-  "generation": 20,
-  "current_coupon_code": "EVWR-UNDX-LRRH-41KW",
-  "issued_at": "2026-12-08T18:00:57.500970+09:00",
-  "reissue_date": "2026-12-08",
-  "reissue_count_today": 2,
+  "generation": 21,
+  "current_coupon_code": "UIKO-TERJ-I1LH-5K2H",
+  "issued_at": "2026-12-09T07:15:34.115418+09:00",
+  "reissue_date": "2026-12-09",
+  "reissue_count_today": 1,
   "history": [
     {
       "generation": 1,
@@ -144,7 +144,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VU5EWC1FVldSLUxSUkgtNDFLVw--&rt=",
       "issued_at": "2026-12-08T18:00:57.500970+09:00",
       "reason": "残10枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 21,
+      "coupon_code": "UIKO-TERJ-I1LH-5K2H",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VEVSSi1VSUtPLUkxTEgtNUsySA--&rt=",
+      "issued_at": "2026-12-09T07:15:34.115418+09:00",
+      "reason": "残10枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VU5EWC1FVldSLUxSUkgtNDFLVw--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VEVSSi1VSUtPLUkxTEgtNUsySA--&rt="
 }
