@@ -1,9 +1,9 @@
 {
-  "generation": 21,
-  "current_coupon_code": "UIKO-TERJ-I1LH-5K2H",
-  "issued_at": "2026-12-09T07:15:34.115418+09:00",
+  "generation": 22,
+  "current_coupon_code": "AJMD-UNW0-DP9Q-NEOA",
+  "issued_at": "2026-12-09T21:15:45.128918+09:00",
   "reissue_date": "2026-12-09",
-  "reissue_count_today": 1,
+  "reissue_count_today": 2,
   "history": [
     {
       "generation": 1,
@@ -151,7 +151,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VEVSSi1VSUtPLUkxTEgtNUsySA--&rt=",
       "issued_at": "2026-12-09T07:15:34.115418+09:00",
       "reason": "残10枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 22,
+      "coupon_code": "AJMD-UNW0-DP9Q-NEOA",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VU5XMC1BSk1ELURQOVEtTkVPQQ--&rt=",
+      "issued_at": "2026-12-09T21:15:45.128918+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VEVSSi1VSUtPLUkxTEgtNUsySA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=VU5XMC1BSk1ELURQOVEtTkVPQQ--&rt="
 }
