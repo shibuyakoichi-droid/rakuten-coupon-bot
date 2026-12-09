@@ -1,9 +1,9 @@
 {
-  "generation": 23,
-  "current_coupon_code": "JWAO-H38U-880I-8OD0",
-  "issued_at": "2026-12-10T01:45:36.046337+09:00",
+  "generation": 24,
+  "current_coupon_code": "0BOX-SAVE-D5VF-2CMT",
+  "issued_at": "2026-12-10T08:45:34.710641+09:00",
   "reissue_date": "2026-12-10",
-  "reissue_count_today": 1,
+  "reissue_count_today": 2,
   "history": [
     {
       "generation": 1,
@@ -165,7 +165,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SDM4VS1KV0FPLTg4MEktOE9EMA--&rt=",
       "issued_at": "2026-12-10T01:45:36.046337+09:00",
       "reason": "残9枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 24,
+      "coupon_code": "0BOX-SAVE-D5VF-2CMT",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=U0FWRS0wQk9YLUQ1VkYtMkNNVA--&rt=",
+      "issued_at": "2026-12-10T08:45:34.710641+09:00",
+      "reason": "残9枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SDM4VS1KV0FPLTg4MEktOE9EMA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=U0FWRS0wQk9YLUQ1VkYtMkNNVA--&rt="
 }
