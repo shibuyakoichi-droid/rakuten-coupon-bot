@@ -1,9 +1,9 @@
 {
-  "generation": 28,
-  "current_coupon_code": "HNWK-4OGB-ST9A-R0HW",
-  "issued_at": "2026-12-10T22:30:45.832556+09:00",
-  "reissue_date": "2026-12-10",
-  "reissue_count_today": 6,
+  "generation": 29,
+  "current_coupon_code": "EAAF-NO02-FG88-QGAQ",
+  "issued_at": "2026-12-11T02:00:55.375690+09:00",
+  "reissue_date": "2026-12-11",
+  "reissue_count_today": 1,
   "history": [
     {
       "generation": 1,
@@ -200,7 +200,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=NE9HQi1ITldLLVNUOUEtUjBIVw--&rt=",
       "issued_at": "2026-12-10T22:30:45.832556+09:00",
       "reason": "残6枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 29,
+      "coupon_code": "EAAF-NO02-FG88-QGAQ",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=Tk8wMi1FQUFGLUZHODgtUUdBUQ--&rt=",
+      "issued_at": "2026-12-11T02:00:55.375690+09:00",
+      "reason": "残3枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=NE9HQi1ITldLLVNUOUEtUjBIVw--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=Tk8wMi1FQUFGLUZHODgtUUdBUQ--&rt="
 }
