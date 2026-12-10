@@ -1,9 +1,9 @@
 {
-  "generation": 25,
-  "current_coupon_code": "JVOC-JXBP-QR5B-OFIX",
-  "issued_at": "2026-12-10T12:45:31.361519+09:00",
+  "generation": 26,
+  "current_coupon_code": "LLSC-H9SK-PHS7-4LEC",
+  "issued_at": "2026-12-10T16:45:34.495119+09:00",
   "reissue_date": "2026-12-10",
-  "reissue_count_today": 3,
+  "reissue_count_today": 4,
   "history": [
     {
       "generation": 1,
@@ -179,7 +179,14 @@
       "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SlhCUC1KVk9DLVFSNUItT0ZJWA--&rt=",
       "issued_at": "2026-12-10T12:45:31.361519+09:00",
       "reason": "残10枚（閾値10）で使い切り"
+    },
+    {
+      "generation": 26,
+      "coupon_code": "LLSC-H9SK-PHS7-4LEC",
+      "pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SDlTSy1MTFNDLVBIUzctNExFQw--&rt=",
+      "issued_at": "2026-12-10T16:45:34.495119+09:00",
+      "reason": "残10枚（閾値10）で使い切り"
     }
   ],
-  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SlhCUC1KVk9DLVFSNUItT0ZJWA--&rt="
+  "current_pc_get_url": "https://coupon.rakuten.co.jp/getCoupon?getkey=SDlTSy1MTFNDLVBIUzctNExFQw--&rt="
 }
